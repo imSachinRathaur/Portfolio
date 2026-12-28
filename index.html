@@ -1353,6 +1353,20 @@
 
     .footer-inner { width: min(var(--content-width), calc(100% - 40px)); }
 
+    .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.logo-icon {
+    width: 35px;
+    height: 40px;
+    object-fit: contain;
+    display: block;
+}
+
     /* Keep content readable over the animated mathematical background. */
     .readability-scrim {
       background:
@@ -1421,10 +1435,10 @@
   <div class="readability-scrim" aria-hidden="true"></div>
 
   <header id="site-header">
-    <a href="#home" class="brand" aria-label="Sachin Rathaur Home">
-        <img src="./favicon.svg" alt="Sachin Rathaur Logo" class="logo-icon">
+   <a href="#home" class="brand" aria-label="Sachin Rathaur Home">
+    <img src="./favicon.svg" alt="Sachin Rathaur Logo" class="logo-icon">
     <span>SACHIN RATHAUR</span>
-    </a>
+  </a>
 
     <nav class="desktop-nav" aria-label="Primary navigation">
       <a href="#home" class="active">Overview</a>
