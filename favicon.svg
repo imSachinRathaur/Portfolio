@@ -1,0 +1,52 @@
+<svg xmlns="http://w3.org" viewBox="0 0 210 245">
+  <style>
+    :root {
+      --sr-main: #0f172a;   /* Light Mode: --text-primary */
+      --sr-gold: #b45309;   /* Light Mode: --accent-gold */
+      --sr-cyan: #0369a1;   /* Light Mode: --accent-cyan */
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --sr-main: #f8fafc; /* Dark Mode: --text-primary */
+        --sr-gold: #f5b942; /* Dark Mode: --accent-gold */
+        --sr-cyan: #38bdf8; /* Dark Mode: --accent-cyan */
+      }
+    }
+  </style>
+
+  <defs>
+    <!-- Smooth Diagonal Melt Gradient across the entire SR monogram -->
+    <linearGradient id="fav-sr-grad" gradientUnits="userSpaceOnUse" x1="55" y1="65" x2="170" y2="195">
+      <stop offset="0%" stop-color="var(--sr-main)" />
+      <stop offset="44%" stop-color="var(--sr-main)" />
+      <stop offset="70%" stop-color="var(--sr-gold)" />
+      <stop offset="100%" stop-color="var(--sr-cyan)" />
+    </linearGradient>
+  </defs>
+
+  <!-- Top Hook -->
+  <path 
+    d="M 145 45 L 75 45 A 30 30 0 0 0 65 103 L 118 122" 
+    fill="none" 
+    stroke="url(#fav-sr-grad)" 
+    stroke-width="28" 
+    stroke-linecap="butt" 
+    stroke-linejoin="round" 
+  />
+  
+  <!-- Single Unbroken Lower Curve -->
+  <path 
+    d="M 48 152 L 118 152 A 26 26 0 0 0 144 126 A 18 18 0 0 1 162 108 L 172 108" 
+    fill="none" 
+    stroke="url(#fav-sr-grad)" 
+    stroke-width="28" 
+    stroke-linecap="butt" 
+    stroke-linejoin="round" 
+  />
+
+  <!-- Bottom Angled Stem -->
+  <polygon 
+    points="126,178 154,167 154,218 126,218" 
+    fill="url(#fav-sr-grad)" 
+  />
+</svg>
