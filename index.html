@@ -7,8 +7,46 @@
   <meta name="theme-color" content="#050914" />
   <meta name="color-scheme" content="dark light" />
   <title>Sachin Rathaur — Mathematics Scholar &amp; Technical Explorer</title>
-   <!-- Custom SVG Favicon -->
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+   <a href="#home" class="brand" aria-label="Sachin Rathaur Home">
+
+  <svg class="logo-icon"
+       viewBox="0 0 210 245"
+       xmlns="http://www.w3.org/2000/svg">
+
+    <defs>
+      <linearGradient id="sr-logo-gradient"
+        x1="55" y1="65" x2="170" y2="195"
+        gradientUnits="userSpaceOnUse">
+
+        <stop offset="0%" stop-color="var(--logo-start)"/>
+        <stop offset="44%" stop-color="var(--logo-start)"/>
+        <stop offset="70%" stop-color="var(--logo-middle)"/>
+        <stop offset="100%" stop-color="var(--logo-end)"/>
+
+      </linearGradient>
+    </defs>
+
+    <path
+      d="M 145 45 L 75 45 A 30 30 0 0 0 65 103 L 118 122"
+      fill="none"
+      stroke="url(#sr-logo-gradient)"
+      stroke-width="28"/>
+
+    <path
+      d="M 48 152 L 118 152 A 26 26 0 0 0 144 126 A 18 18 0 0 1 162 108 L 172 108"
+      fill="none"
+      stroke="url(#sr-logo-gradient)"
+      stroke-width="28"/>
+
+    <polygon
+      points="126,178 154,167 154,218 126,218"
+      fill="url(#sr-logo-gradient)"/>
+
+  </svg>
+
+  <span>SACHIN RATHAUR</span>
+
+</a>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -84,6 +122,34 @@
       --fallback-eq: rgba(15, 23, 42, 0.08);
     }
 
+    /* Light Theme */
+:root,
+[data-theme="light"] {
+    --logo-start: #0f172a;
+    --logo-middle: #b45309;
+    --logo-end: #0369a1;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --logo-start: #ffffff;
+    --logo-middle: #fbbf24;
+    --logo-end: #38bdf8;
+}
+
+/* Logo Styling */
+.logo-icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    display: block;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
     * {
       margin: 0;
       padding: 0;
