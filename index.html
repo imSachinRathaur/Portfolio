@@ -1,63 +1,24 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Sachin Rathaur — B.Sc. Mathematics Gold Medalist, M.Sc. Mathematics scholar, and technology explorer from Uttar Pradesh." />
-  <meta name="theme-color" content="#050914" />
-  <meta name="color-scheme" content="dark light" />
   <title>Sachin Rathaur — Mathematics Scholar &amp; Technical Explorer</title>
-   <a href="#home" class="brand" aria-label="Sachin Rathaur Home">
-
-  <svg class="logo-icon"
-       viewBox="0 0 210 245"
-       xmlns="http://www.w3.org/2000/svg">
-
-    <defs>
-      <linearGradient id="sr-logo-gradient"
-        x1="55" y1="65" x2="170" y2="195"
-        gradientUnits="userSpaceOnUse">
-
-        <stop offset="0%" stop-color="var(--logo-start)"/>
-        <stop offset="44%" stop-color="var(--logo-start)"/>
-        <stop offset="70%" stop-color="var(--logo-middle)"/>
-        <stop offset="100%" stop-color="var(--logo-end)"/>
-
-      </linearGradient>
-    </defs>
-
-    <path
-      d="M 145 45 L 75 45 A 30 30 0 0 0 65 103 L 118 122"
-      fill="none"
-      stroke="url(#sr-logo-gradient)"
-      stroke-width="28"/>
-
-    <path
-      d="M 48 152 L 118 152 A 26 26 0 0 0 144 126 A 18 18 0 0 1 162 108 L 172 108"
-      fill="none"
-      stroke="url(#sr-logo-gradient)"
-      stroke-width="28"/>
-
-    <polygon
-      points="126,178 154,167 154,218 126,218"
-      fill="url(#sr-logo-gradient)"/>
-
-  </svg>
-
-  <span>SACHIN RATHAUR</span>
-
-</a>
-
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script>
     try {
-      const savedTheme = localStorage.getItem('sr-theme');
-      if (savedTheme === 'light' || savedTheme === 'dark') {
+      const savedTheme = localStorage.getItem('sr-theme-v2');
+      if (savedTheme === 'dark' || savedTheme === 'light') {
         document.documentElement.setAttribute('data-theme', savedTheme);
+      } else {
+        document.documentElement.setAttribute('data-theme', 'light');
       }
-    } catch (e) {}
+    } catch (e) {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
   </script>
   <style>
     :root {
@@ -81,14 +42,22 @@
       --accent-emerald: #34d399;
       --accent-emerald-soft: rgba(52, 211, 153, 0.13);
       --accent-emerald-border: rgba(52, 211, 153, 0.36);
+      --accent-rose: #fb7185;
+      --accent-rose-soft: rgba(251, 113, 133, 0.13);
+      --accent-rose-border: rgba(251, 113, 133, 0.36);
       --border-color: rgba(148, 163, 184, 0.18);
       --border-strong: rgba(56, 189, 248, 0.45);
       --chip-bg: rgba(255, 255, 255, 0.055);
       --chip-hover: rgba(255, 255, 255, 0.10);
+      --input-bg: rgba(5, 9, 20, 0.56);
       --shadow-card: 0 22px 48px -12px rgba(0, 0, 0, 0.58);
       --shadow-header: 0 14px 36px -8px rgba(0, 0, 0, 0.55);
       --timeline-line: linear-gradient(180deg, #34d399 0%, #f5b942 40%, #38bdf8 100%);
       --fallback-eq: rgba(186, 230, 253, 0.11);
+      --globe-pill-bg: rgba(8, 15, 32, 0.76);
+      --globe-pill-border: rgba(148, 163, 184, 0.28);
+      --globe-pill-text: #e2e8f0;
+      --globe-tooltip-bg: rgba(8, 13, 27, 0.92);
     }
 
     [data-theme="light"] {
@@ -112,44 +81,24 @@
       --accent-emerald: #047857;
       --accent-emerald-soft: rgba(4, 120, 87, 0.09);
       --accent-emerald-border: rgba(4, 120, 87, 0.28);
+      --accent-rose: #be123c;
+      --accent-rose-soft: rgba(190, 18, 60, 0.08);
+      --accent-rose-border: rgba(190, 18, 60, 0.28);
       --border-color: rgba(15, 23, 42, 0.11);
       --border-strong: rgba(3, 105, 161, 0.36);
       --chip-bg: rgba(15, 23, 42, 0.045);
       --chip-hover: rgba(15, 23, 42, 0.085);
+      --input-bg: rgba(248, 250, 252, 0.92);
       --shadow-card: 0 18px 42px -12px rgba(15, 23, 42, 0.10);
       --shadow-header: 0 12px 30px -8px rgba(15, 23, 42, 0.10);
       --timeline-line: linear-gradient(180deg, #047857 0%, #b45309 40%, #0369a1 100%);
       --fallback-eq: rgba(15, 23, 42, 0.08);
+      --globe-pill-bg: rgba(255, 255, 255, 0.86);
+      --globe-pill-border: rgba(15, 23, 42, 0.16);
+      --globe-pill-text: #0f172a;
+      --globe-tooltip-bg: rgba(255, 255, 255, 0.96);
     }
 
-    /* Light Theme */
-:root,
-[data-theme="light"] {
-    --logo-start: #0f172a;
-    --logo-middle: #b45309;
-    --logo-end: #0369a1;
-}
-
-/* Dark Theme */
-[data-theme="dark"] {
-    --logo-start: #ffffff;
-    --logo-middle: #fbbf24;
-    --logo-end: #38bdf8;
-}
-
-/* Logo Styling */
-.logo-icon {
-    width: 20px;
-    height: 20px;
-    flex-shrink: 0;
-    display: block;
-}
-
-.brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-}
     * {
       margin: 0;
       padding: 0;
@@ -283,9 +232,10 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       z-index: 80;
       box-shadow: var(--shadow-header);
+      overflow: visible;
       transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
     }
 
@@ -295,10 +245,18 @@
       padding-bottom: 9px;
     }
 
+    .brand-cluster {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-shrink: 0;
+      min-width: 0;
+    }
+
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 11px;
+      gap: 10px;
       font-family: 'Cinzel', Georgia, serif;
       font-weight: 800;
       font-size: 15px;
@@ -309,30 +267,228 @@
       flex-shrink: 0;
     }
 
-    .brand-mark {
+    /* Theme-Aware Custom Monogram Logo (exact favicon.svg geometry) */
+    .brand-logo {
       width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #f5b942 0%, #0284c7 100%);
-      color: #ffffff;
-      font-family: 'JetBrains Mono', monospace;
-      font-weight: 700;
-      font-size: 16px;
+      height: 36px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 4px 14px rgba(2, 132, 199, 0.28);
-      transition: transform 0.3s ease;
+      flex-shrink: 0;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), filter 0.3s ease;
     }
 
-    .brand:hover .brand-mark {
-      transform: rotate(-10deg) scale(1.06);
+    .brand-logo svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      overflow: visible;
     }
 
-    nav.desktop-nav {
+    [data-theme="light"] .brand-logo .sr-shape-light { display: inline; }
+    [data-theme="light"] .brand-logo .sr-shape-dark  { display: none; }
+    [data-theme="dark"]  .brand-logo .sr-shape-light { display: none; }
+    [data-theme="dark"]  .brand-logo .sr-shape-dark  { display: inline; }
+
+    [data-theme="dark"] .brand-logo {
+      filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.25));
+    }
+
+    [data-theme="light"] .brand-logo {
+      filter: drop-shadow(0 2px 6px rgba(15, 23, 42, 0.14));
+    }
+
+    .brand:hover .brand-logo {
+      transform: scale(1.07);
+    }
+
+    /* Hero Two-Column Layout & Interactive 3D Qualification Globe */
+    .hero-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(290px, 0.85fr);
+      align-items: center;
+      gap: 44px;
+      width: 100%;
+    }
+
+    .hero-globe-col {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 360px;
+      z-index: 12;
+    }
+
+    .hero-globe-stage {
+      position: relative;
+      width: 348px;
+      height: 348px;
+      max-width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      cursor: grab;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: none;
+      transition: transform 0.28s ease;
+    }
+
+    .hero-globe-stage:active {
+      cursor: grabbing;
+    }
+
+    .hero-globe-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-globe-nodes {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .globe-node {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--globe-pill-bg);
+      border: 1px solid var(--globe-pill-border);
+      color: var(--globe-pill-text);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      line-height: 1.15;
+      white-space: nowrap;
+      pointer-events: auto;
+      cursor: pointer;
+      transform-origin: center center;
+      will-change: transform, opacity;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .globe-node.type-tool {
+      padding: 6px;
+      border-radius: 50%;
+      width: 34px;
+      height: 34px;
+    }
+
+    .globe-node.type-tool svg {
+      width: 20px;
+      height: 20px;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .globe-node.type-highlight-gold {
+      background: var(--accent-gold-soft);
+      border-color: var(--accent-gold-border);
+      color: var(--accent-gold);
+      box-shadow: 0 0 14px rgba(245, 185, 66, 0.26);
+    }
+
+    .globe-node.type-highlight-cyan {
+      background: var(--accent-cyan-soft);
+      border-color: var(--accent-cyan-border);
+      color: var(--accent-cyan);
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.24);
+    }
+
+    .globe-node.type-highlight-emerald {
+      background: var(--accent-emerald-soft);
+      border-color: var(--accent-emerald-border);
+      color: var(--accent-emerald);
+      box-shadow: 0 0 14px rgba(52, 211, 153, 0.24);
+    }
+
+    .globe-node.type-academic {
+      border-color: var(--accent-cyan-border);
+    }
+
+    .globe-node:hover,
+    .globe-node.is-focused {
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 16px rgba(56, 189, 248, 0.48);
+    }
+
+    .globe-node.type-highlight-gold:hover,
+    .globe-node.type-highlight-gold.is-focused {
+      border-color: var(--accent-gold);
+      box-shadow: 0 0 18px rgba(245, 185, 66, 0.56);
+    }
+
+    .globe-tooltip {
+      position: absolute;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      padding: 7px 14px;
+      border-radius: 12px;
+      background: var(--globe-tooltip-bg);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.3;
+      white-space: nowrap;
+      box-shadow: var(--shadow-header);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 25;
+    }
+
+    .globe-tooltip .tt-cat {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.75px;
+      color: var(--accent-cyan);
+      margin-bottom: 1px;
+    }
+
+    .globe-tooltip.visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .globe-hint {
+      margin-top: 14px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      opacity: 0.78;
+    }
+
+        nav.desktop-nav {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 4px;
     }
 
     nav.desktop-nav a {
@@ -341,7 +497,7 @@
       text-decoration: none;
       font-size: 13px;
       font-weight: 600;
-      padding: 8px 14px;
+      padding: 8px 13px;
       border-radius: 999px;
       transition: color 0.22s ease, background 0.22s ease;
       white-space: nowrap;
@@ -491,7 +647,7 @@
       display: flex;
       flex-direction: column;
       justify-content: center;
-      padding-top: 132px;
+      padding-top: 136px;
       padding-bottom: 84px;
     }
 
@@ -530,27 +686,6 @@
       background: var(--accent-cyan-soft);
       color: var(--accent-cyan);
       border: 1px solid var(--accent-cyan-border);
-    }
-
-    .hero-eyebrow {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      margin-bottom: 12px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .hero-eyebrow::before {
-      content: "";
-      width: 26px;
-      height: 1px;
-      background: var(--accent-gold);
-      display: inline-block;
     }
 
     h1.hero-title {
@@ -606,7 +741,10 @@
       font-size: 14px;
       font-weight: 700;
       text-decoration: none;
-      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background 0.22s ease, opacity 0.22s ease;
     }
 
     .btn-primary {
@@ -615,9 +753,15 @@
       box-shadow: 0 12px 28px -8px rgba(2, 132, 199, 0.42);
     }
 
-    .btn-primary:hover {
+    .btn-primary:hover:not(:disabled) {
       transform: translateY(-2px);
       box-shadow: 0 16px 34px -8px rgba(245, 185, 66, 0.36);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.72;
+      cursor: not-allowed;
+      transform: none;
     }
 
     .btn-primary svg,
@@ -627,7 +771,7 @@
       transition: transform 0.22s ease;
     }
 
-    .btn-primary:hover svg {
+    .btn-primary:hover:not(:disabled) svg {
       transform: translateX(3px);
     }
 
@@ -997,12 +1141,12 @@
       color: var(--accent-emerald);
     }
 
-    /* Prominent Contact Section */
+    /* Prominent Contact Section — Message Form */
     .contact-panel {
       display: grid;
-      grid-template-columns: 1.15fr 1fr;
-      gap: 36px;
-      align-items: center;
+      grid-template-columns: 0.95fr 1.15fr;
+      gap: 40px;
+      align-items: start;
       padding: 40px;
     }
 
@@ -1017,42 +1161,201 @@
 
     .contact-copy p {
       color: var(--text-secondary);
-      font-size: 0.98rem;
-      max-width: 500px;
+      font-size: 0.97rem;
+      max-width: 440px;
+      margin-bottom: 24px;
     }
 
-    .social-grid {
+    .contact-meta {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
       gap: 12px;
     }
 
-    .social-card-link {
+    .contact-meta-item {
       display: flex;
       align-items: center;
       gap: 12px;
-      padding: 13px 16px;
+      padding: 12px 14px;
       border-radius: 14px;
       background: var(--chip-bg);
       border: 1px solid var(--border-color);
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .contact-meta-item strong {
+      display: block;
       color: var(--text-primary);
-      text-decoration: none;
-      font-size: 13.5px;
+      font-size: 0.82rem;
+      font-family: 'JetBrains Mono', monospace;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      margin-bottom: 1px;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 18px;
+      width: 100%;
+    }
+
+    .form-row {
+      display: grid;
+      gap: 7px;
+    }
+
+    .form-row label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .form-row label .req {
+      color: var(--accent-gold);
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 13px;
+      border: 1px solid var(--border-color);
+      background: var(--input-bg);
+      color: var(--text-primary);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.94rem;
+      line-height: 1.5;
+      transition: border-color 0.22s ease, box-shadow 0.22s ease, background-color 0.25s ease;
+    }
+
+    .form-input::placeholder,
+    .form-textarea::placeholder {
+      color: var(--text-muted);
+      opacity: 0.78;
+    }
+
+    .form-input:hover,
+    .form-textarea:hover {
+      border-color: var(--border-strong);
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      outline: none;
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 0 3px var(--accent-cyan-soft);
+    }
+
+    .form-input[aria-invalid="true"],
+    .form-textarea[aria-invalid="true"] {
+      border-color: var(--accent-rose);
+      box-shadow: 0 0 0 3px var(--accent-rose-soft);
+    }
+
+    .form-textarea {
+      min-height: 128px;
+      resize: vertical;
+    }
+
+    .field-error {
+      font-size: 0.8rem;
       font-weight: 600;
-      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease, box-shadow 0.22s ease;
+      color: var(--accent-rose);
+      min-height: 0;
+      display: none;
     }
 
-    .social-card-link:hover {
-      transform: translateY(-3px);
-      border-color: var(--accent-cyan-border);
-      background: var(--chip-hover);
-      box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.35);
+    .field-error.visible {
+      display: block;
+      animation: fadeSlideIn 0.22s ease;
     }
 
-    .social-card-link svg {
-      width: 26px;
-      height: 26px;
-      flex-shrink: 0;
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      padding-top: 2px;
+    }
+
+    .form-submit {
+      min-width: 190px;
+    }
+
+    .btn-spinner {
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      border-top-color: #ffffff;
+      animation: spin 0.7s linear infinite;
+      display: none;
+    }
+
+    .form-submit.loading .btn-spinner {
+      display: inline-block;
+    }
+
+    .form-submit.loading .btn-arrow {
+      display: none;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .form-status {
+      padding: 13px 16px;
+      border-radius: 13px;
+      font-size: 0.88rem;
+      line-height: 1.55;
+      display: none;
+      border: 1px solid transparent;
+    }
+
+    .form-status.visible {
+      display: block;
+      animation: fadeSlideIn 0.28s ease;
+    }
+
+    .form-status.info {
+      background: var(--accent-gold-soft);
+      border-color: var(--accent-gold-border);
+      color: var(--text-primary);
+    }
+
+    .form-status.error {
+      background: var(--accent-rose-soft);
+      border-color: var(--accent-rose-border);
+      color: var(--accent-rose);
+    }
+
+    .form-status.success {
+      background: var(--accent-emerald-soft);
+      border-color: var(--accent-emerald-border);
+      color: var(--accent-emerald);
+    }
+
+    .form-status strong {
+      display: block;
+      margin-bottom: 3px;
+      font-size: 0.9rem;
+    }
+
+    .form-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
     }
 
     /* Footer */
@@ -1141,12 +1444,14 @@
       align-items: center;
       justify-content: center;
       text-decoration: none;
-      transition: transform 0.22s ease, border-color 0.22s ease;
+      opacity: 1;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
     }
 
     .app-icon-link:hover {
       transform: translateY(-3px) scale(1.05);
       border-color: var(--accent-cyan);
+      box-shadow: 0 8px 18px -8px rgba(3, 105, 161, 0.35);
     }
 
     .app-icon-link svg {
@@ -1180,6 +1485,21 @@
     .reveal-delay-3 { transition-delay: 0.24s; }
 
     /* Responsive Breakpoints */
+    @media (max-width: 1120px) {
+      .hero-layout {
+        grid-template-columns: minmax(0, 1.15fr) minmax(270px, 0.85fr);
+        gap: 28px;
+      }
+      .hero-globe-stage {
+        width: 300px;
+        height: 300px;
+      }
+      nav.desktop-nav a {
+        padding: 7px 10px;
+        font-size: 12.5px;
+      }
+    }
+
     @media (max-width: 1024px) {
       .grid-3 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1188,6 +1508,17 @@
         grid-template-columns: 1fr;
         gap: 28px;
         padding: 32px;
+      }
+      .hero-layout {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .hero-globe-col {
+        min-height: 310px;
+      }
+      .hero-globe-stage {
+        width: 286px;
+        height: 286px;
       }
     }
 
@@ -1239,11 +1570,9 @@
       .contact-panel {
         padding: 24px;
       }
-      .social-grid {
-        grid-template-columns: 1fr 1fr;
-      }
       .btn-primary,
-      .btn-outline {
+      .btn-outline,
+      .form-submit {
         width: 100%;
       }
       header {
@@ -1253,16 +1582,26 @@
       .brand {
         font-size: 13.5px;
       }
-      .brand-mark {
+      .brand-logo {
         width: 30px;
-        height: 30px;
-        font-size: 14px;
+        height: 32px;
       }
-    }
-
-    @media (max-width: 420px) {
-      .social-grid {
-        grid-template-columns: 1fr;
+      .hero-globe-stage {
+        width: 256px;
+        height: 256px;
+      }
+      .globe-node {
+        font-size: 9.5px;
+        padding: 3px 8px;
+      }
+      .globe-node.type-tool {
+        width: 29px;
+        height: 29px;
+        padding: 5px;
+      }
+      .globe-node.type-tool svg {
+        width: 17px;
+        height: 17px;
       }
     }
 
@@ -1280,198 +1619,11 @@
       .btn-primary,
       .btn-outline,
       .brand-chip,
-      .social-card-link,
-      .app-icon-link {
+      .app-icon-link,
+      .hero-globe-stage {
         transition: none !important;
       }
     }
-
-    /* ---------- Portfolio refinement layer ---------- */
-    :root {
-      --content-width: 1120px;
-      --section-space: clamp(76px, 8vw, 112px);
-      --card-radius: 22px;
-    }
-
-    body {
-      line-height: 1.72;
-      text-rendering: optimizeLegibility;
-    }
-
-    main, footer { isolation: isolate; }
-
-    section {
-      width: min(var(--content-width), calc(100% - 40px));
-      padding-top: var(--section-space);
-      padding-bottom: clamp(44px, 5vw, 68px);
-    }
-
-    section#home {
-      min-height: min(900px, 100svh);
-      min-height: min(900px, 100vh);
-    }
-
-    h1, h2, h3, h4, h5 {
-      text-wrap: balance;
-      line-height: 1.18;
-    }
-
-    p, li { text-wrap: pretty; }
-
-    .section-heading,
-    .section-title,
-    .hero-title {
-      letter-spacing: -0.035em;
-    }
-
-    .card, .timeline-card, .contact-panel, .social-card-link {
-      border-radius: var(--card-radius);
-      box-shadow: var(--shadow-card);
-    }
-
-    .card, .timeline-card {
-      position: relative;
-      overflow: hidden;
-      isolation: isolate;
-      transition:
-        transform .35s cubic-bezier(.2,.75,.25,1),
-        border-color .3s ease,
-        background .3s ease,
-        box-shadow .35s ease;
-    }
-
-    .card::before, .timeline-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      opacity: 0;
-      background: radial-gradient(
-        360px circle at var(--mx, 50%) var(--my, 50%),
-        var(--card-highlight),
-        transparent 68%
-      );
-      transition: opacity .25s ease;
-    }
-
-    .card:hover::before, .timeline-card:hover::before { opacity: 1; }
-
-    .card:hover, .timeline-card:hover {
-      border-color: var(--accent-cyan-border);
-      box-shadow: 0 28px 60px -24px rgba(0,0,0,.58);
-    }
-
-    .card-icon, .brand-mark {
-      flex: 0 0 auto;
-    }
-
-    .card-icon {
-      display: inline-grid;
-      place-items: center;
-      min-width: 46px;
-      min-height: 46px;
-      border-radius: 15px;
-    }
-
-    .card-icon svg, .card-icon img {
-      width: 23px;
-      height: 23px;
-      display: block;
-    }
-
-    .brand-chip {
-      white-space: nowrap;
-      transition: transform .22s ease, border-color .22s ease, background .22s ease;
-    }
-    .brand-chip:hover { transform: translateY(-2px); }
-
-    .btn-primary, .btn-outline {
-      min-height: 48px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      border-radius: 999px;
-      font-weight: 700;
-      letter-spacing: .005em;
-      transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
-    }
-    .btn-primary:hover, .btn-outline:hover {
-      transform: translateY(-2px);
-    }
-    .btn-primary:active, .btn-outline:active { transform: translateY(0) scale(.985); }
-
-    .social-card-link, .app-icon-link {
-      box-shadow: none;
-    }
-    .social-card-link svg, .app-icon-link svg {
-      display: block;
-      flex: 0 0 auto;
-    }
-    a[data-unconfigured="true"] {
-      cursor: not-allowed !important;
-      opacity: .48;
-      filter: saturate(.55);
-      pointer-events: none;
-      text-decoration: none;
-    }
-
-    .footer-inner { width: min(var(--content-width), calc(100% - 40px)); }
-
-    .brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-}
-
-.logo-icon {
-    width: 35px;
-    height: 35px;
-    object-fit: contain;
-    display: block;
-}
-
-    /* Keep content readable over the animated mathematical background. */
-    .readability-scrim {
-      background:
-        radial-gradient(ellipse at 50% 25%, transparent 0%, var(--bg-base) 105%),
-        var(--bg-scrim);
-      opacity: .92;
-    }
-
-    /* Better small-screen hierarchy and tap targets. */
-    @media (max-width: 680px) {
-      section { width: min(100% - 32px, var(--content-width)); }
-      section#home { min-height: auto; }
-      .card, .timeline-card { border-radius: 19px; }
-      .social-card-link { min-height: 56px; }
-      .theme-toggle, .menu-toggle { width: 42px; height: 42px; }
-      .footer-inner { width: calc(100% - 32px); }
-    }
-
-    @media (max-width: 380px) {
-      header { width: calc(100% - 20px); gap: 8px; }
-      .brand { gap: 8px; font-size: 12px; letter-spacing: .45px; }
-      .header-actions { gap: 5px; }
-    }
-
-    @media (hover: none), (pointer: coarse) {
-      .card:hover, .timeline-card:hover, .social-card-link:hover {
-        transform: none;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        scroll-behavior: auto !important;
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-      }
-    }
-
   </style>
   <script type="importmap">
     {
@@ -1501,10 +1653,75 @@
   <div class="readability-scrim" aria-hidden="true"></div>
 
   <header id="site-header">
-   <a href="#home" class="brand" aria-label="Sachin Rathaur Home">
-    <img src="./favicon.svg" alt="Sachin Rathaur Logo" class="logo-icon">
-    <span>SACHIN RATHAUR</span>
-  </a>
+    <div class="brand-cluster">
+      <a href="#home" class="brand" aria-label="Sachin Rathaur Home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 245" role="img" aria-label="SR Monogram">
+            <defs>
+              <!-- Light Mode Gradient -->
+              <linearGradient id="sr-nav-grad-light" gradientUnits="userSpaceOnUse" x1="55" y1="65" x2="170" y2="195">
+                <stop offset="0%" stop-color="#0f172a"/>
+                <stop offset="44%" stop-color="#0f172a"/>
+                <stop offset="70%" stop-color="#b45309"/>
+                <stop offset="100%" stop-color="#0369a1"/>
+              </linearGradient>
+              <!-- Dark Mode Gradient -->
+              <linearGradient id="sr-nav-grad-dark" gradientUnits="userSpaceOnUse" x1="55" y1="65" x2="170" y2="195">
+                <stop offset="0%" stop-color="#FFFFFF"/>
+                <stop offset="44%" stop-color="#FFFFFF"/>
+                <stop offset="70%" stop-color="#FBBF24"/>
+                <stop offset="100%" stop-color="#38BDF8"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Light Mode Monogram -->
+            <g class="sr-shape-light">
+              <path
+                d="M 145 45 L 75 45 A 30 30 0 0 0 65 103 L 118 122"
+                fill="none"
+                stroke="url(#sr-nav-grad-light)"
+                stroke-width="28"
+                stroke-linecap="butt"
+                stroke-linejoin="round"/>
+              <path
+                d="M 48 152 L 118 152 A 26 26 0 0 0 144 126 A 18 18 0 0 1 162 108 L 172 108"
+                fill="none"
+                stroke="url(#sr-nav-grad-light)"
+                stroke-width="28"
+                stroke-linecap="butt"
+                stroke-linejoin="round"/>
+              <polygon
+                points="126,178 154,167 154,218 126,218"
+                fill="url(#sr-nav-grad-light)"/>
+            </g>
+
+            <!-- Dark Mode Monogram -->
+            <g class="sr-shape-dark">
+              <path
+                d="M 145 45 L 75 45 A 30 30 0 0 0 65 103 L 118 122"
+                fill="none"
+                stroke="url(#sr-nav-grad-dark)"
+                stroke-width="28"
+                stroke-linecap="butt"
+                stroke-linejoin="round"/>
+              <path
+                d="M 48 152 L 118 152 A 26 26 0 0 0 144 126 A 18 18 0 0 1 162 108 L 172 108"
+                fill="none"
+                stroke="url(#sr-nav-grad-dark)"
+                stroke-width="28"
+                stroke-linecap="butt"
+                stroke-linejoin="round"/>
+              <polygon
+                points="126,178 154,167 154,218 126,218"
+                fill="url(#sr-nav-grad-dark)"/>
+            </g>
+          </svg>
+        </span>
+        <span>SACHIN RATHAUR</span>
+      </a>
+
+
+    </div>
 
     <nav class="desktop-nav" aria-label="Primary navigation">
       <a href="#home" class="active">Overview</a>
@@ -1515,8 +1732,8 @@
     </nav>
 
     <div class="header-actions">
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme" aria-pressed="false">
-        <svg aria-hidden="true" class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle Light and Dark Mode" title="Switch Light / Dark Mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="12" cy="12" r="5"></circle>
           <line x1="12" y1="1" x2="12" y2="3"></line>
           <line x1="12" y1="21" x2="12" y2="23"></line>
@@ -1527,18 +1744,18 @@
           <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
           <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
         </svg>
-        <svg aria-hidden="true" class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
         </svg>
       </button>
 
       <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
-        <svg aria-hidden="true" class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <line x1="3" y1="7" x2="21" y2="7"></line>
           <line x1="3" y1="12" x2="21" y2="12"></line>
           <line x1="3" y1="17" x2="21" y2="17"></line>
         </svg>
-        <svg aria-hidden="true" class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;">
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;">
           <line x1="18" y1="6" x2="6" y2="18"></line>
           <line x1="6" y1="6" x2="18" y2="18"></line>
         </svg>
@@ -1558,17 +1775,16 @@
   <main id="main-content">
     <!-- Hero Section -->
     <section id="home">
-      <div class="hero-inner">
+      <div class="hero-layout">
+        <div class="hero-inner">
         <div class="hero-badges hero-enter d1">
           <span class="badge gold">★ B.Sc. Mathematics Gold Medalist</span>
           <span class="badge cyan">M.Sc. Mathematics Scholar • Tech Explorer</span>
         </div>
 
-        <div class="hero-eyebrow hero-enter d2">Firozabad / Agra, Uttar Pradesh</div>
+        <h1 class="hero-title hero-enter d2">Sachin Rathaur</h1>
 
-        <h1 class="hero-title hero-enter d3">Sachin Rathaur</h1>
-
-        <p class="hero-motto hero-enter d4">“No two days are ever the same — expanding my knowledge every single day.”</p>
+        <p class="hero-motto hero-enter d3">“No two days are ever the same — expanding my knowledge every single day.”</p>
 
         <p class="hero-summary hero-enter d4">
           Currently pursuing M.Sc. Mathematics at C.L. Jain College, Firozabad (Dr. Bhimrao Ambedkar University, Agra) and B.Sc. Mathematics College Topper &amp; Gold Medalist. Driven by deep curiosity for technology, rapid self-learning, and hands-on proficiency across Computer Basics, DTP Design, and modern AI platforms.
@@ -1577,7 +1793,7 @@
         <div class="cta-group hero-enter d5">
           <a href="#qualifications" class="btn-primary">
             <span>View Qualifications &amp; Tools</span>
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="5" y1="12" x2="19" y2="12"></line>
               <polyline points="12 5 19 12 12 19"></polyline>
             </svg>
@@ -1599,6 +1815,20 @@
             <div class="stat-value">98 / 100</div>
           </div>
         </div>
+        </div>
+
+        <!-- Interactive 3D Qualification Globe (Right Side of Hero) -->
+        <div class="hero-globe-col hero-enter d4" id="hero-globe-col" aria-label="Interactive 3D Qualification and Technology Globe">
+          <div class="hero-globe-stage" id="hero-globe-stage" role="region" aria-label="Drag to rotate Qualification Globe">
+            <canvas class="hero-globe-canvas" id="hero-globe-canvas" aria-hidden="true"></canvas>
+            <div class="hero-globe-nodes" id="hero-globe-nodes"></div>
+          </div>
+          <div class="globe-tooltip" id="globe-tooltip" role="status" aria-live="polite">
+            <span class="tt-cat" id="globe-tooltip-cat"></span>
+            <span id="globe-tooltip-title"></span>
+          </div>
+          <div class="globe-hint" aria-hidden="true">Drag to rotate &bull; Hover to inspect</div>
+        </div>
       </div>
     </section>
 
@@ -1614,7 +1844,7 @@
           <div class="card-top">
             <span class="card-eyebrow">Natural Talent</span>
             <span class="card-icon" aria-hidden="true">
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
               </svg>
             </span>
@@ -1629,7 +1859,7 @@
           <div class="card-top">
             <span class="card-eyebrow gold">Passion &amp; Hobby</span>
             <span class="card-icon gold" aria-hidden="true">
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="10"></circle>
                 <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
               </svg>
@@ -1645,7 +1875,7 @@
           <div class="card-top">
             <span class="card-eyebrow emerald">Daily Philosophy</span>
             <span class="card-icon emerald" aria-hidden="true">
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
                 <polyline points="17 6 23 6 23 12"></polyline>
               </svg>
@@ -1671,7 +1901,7 @@
           <div class="card-top">
             <span class="card-eyebrow">Course Completed</span>
             <span class="card-icon" aria-hidden="true">
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
                 <line x1="8" y1="21" x2="16" y2="21"></line>
                 <line x1="12" y1="17" x2="12" y2="21"></line>
@@ -1684,7 +1914,7 @@
           </p>
           <div class="brand-chips">
             <span class="brand-chip">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <rect x="8" y="3" width="21" height="26" rx="2.5" fill="#2B7CD3"/>
                 <path d="M8 9.5H29V16H8V9.5Z" fill="#185ABD"/>
                 <path d="M8 16H29V22.5H8V16Z" fill="#103F91"/>
@@ -1695,7 +1925,7 @@
             </span>
 
             <span class="brand-chip">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <rect x="8" y="3" width="21" height="26" rx="2.5" fill="#33C481"/>
                 <path d="M8 9.5H29V16H8V9.5Z" fill="#21A366"/>
                 <path d="M8 16H29V22.5H8V16Z" fill="#107C41"/>
@@ -1706,7 +1936,7 @@
             </span>
 
             <span class="brand-chip">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <circle cx="18.5" cy="16" r="11.5" fill="#FF8F6B"/>
                 <path d="M18.5 4.5A11.5 11.5 0 0 1 30 16H18.5V4.5Z" fill="#ED6C47"/>
                 <path d="M7 16H30A11.5 11.5 0 0 1 7 16Z" fill="#D35230"/>
@@ -1722,7 +1952,7 @@
           <div class="card-top">
             <span class="card-eyebrow gold">Course Completed</span>
             <span class="card-icon gold" aria-hidden="true">
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
                 <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
                 <path d="M2 2l7.586 7.586"></path>
@@ -1736,7 +1966,7 @@
           </p>
           <div class="brand-chips">
             <span class="brand-chip">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <rect x="3" y="3" width="26" height="26" rx="6" fill="#5CB85C"/>
                 <path d="M16 5L22 15L19 25H13L10 15L16 5Z" fill="#FFFFFF"/>
                 <path d="M16 5L18.5 11H13.5L16 5Z" fill="#1E293B"/>
@@ -1747,7 +1977,7 @@
             </span>
 
             <span class="brand-chip">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <rect x="3" y="3" width="26" height="26" rx="6" fill="#001E36"/>
                 <rect x="4" y="4" width="24" height="24" rx="5" stroke="#31A8FF" stroke-width="1.5"/>
                 <text x="16" y="20.5" text-anchor="middle" fill="#31A8FF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="13.5">Ps</text>
@@ -1761,7 +1991,7 @@
           <div class="card-top">
             <span class="card-eyebrow emerald">Daily Exploration</span>
             <span class="card-icon emerald" aria-hidden="true">
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-1v1a4 4 0 0 1-8 0v-1H7a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h1V6a4 4 0 0 1 4-4z"></path>
                 <circle cx="9.5" cy="11" r="1"></circle>
                 <circle cx="14.5" cy="11" r="1"></circle>
@@ -1774,7 +2004,7 @@
           </p>
           <div class="brand-chips">
             <span class="brand-chip">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <rect x="3" y="3" width="26" height="26" rx="6" fill="#10A37F"/>
                 <path d="M22.2 14.3a4.6 4.6 0 0 0-.4-3.8 4.7 4.7 0 0 0-5-2.2 4.6 4.6 0 0 0-3.5-1.5 4.7 4.7 0 0 0-4.5 3.2 4.6 4.6 0 0 0-3.1 2.2 4.7 4.7 0 0 0 .6 5.5 4.6 4.6 0 0 0 .4 3.8 4.7 4.7 0 0 0 5 2.2 4.6 4.6 0 0 0 3.5 1.5 4.7 4.7 0 0 0 4.5-3.2 4.6 4.6 0 0 0 3.1-2.2 4.7 4.7 0 0 0-.6-5.5Z" stroke="#FFFFFF" stroke-width="1.5"/>
                 <circle cx="16" cy="16" r="2.6" stroke="#FFFFFF" stroke-width="1.4"/>
@@ -1783,7 +2013,7 @@
             </span>
 
             <span class="brand-chip">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <rect x="3" y="3" width="26" height="26" rx="6" fill="#D97757"/>
                 <path d="M16 7V25M7 16H25M9.6 9.6L22.4 22.4M22.4 9.6L9.6 22.4M12.2 7.8L19.8 24.2M24.2 12.2L7.8 19.8" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
               </svg>
@@ -1791,7 +2021,7 @@
             </span>
 
             <span class="brand-chip">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <defs>
                   <linearGradient id="gem-grad" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse">
                     <stop offset="0%" stop-color="#4285F4"/>
@@ -1891,75 +2121,106 @@
       </div>
     </section>
 
-    <!-- Prominent Contact Section -->
+    <!-- Contact Section — Premium Message Form -->
     <section id="contact">
       <div class="card contact-panel reveal">
         <div class="contact-copy">
           <div class="sec-kicker">04 // Get In Touch</div>
-          <h2>Connect Directly</h2>
+          <h2>Send a Message</h2>
           <p>
-            Reach out on your preferred platform for academic collaboration, technical discussions, or connecting with me directly.
+            Have a question about mathematics, academic collaboration, or technology? Write a message below and I'll be glad to connect.
           </p>
+
+          <div class="contact-meta">
+            <div class="contact-meta-item">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
+              <div>
+                <strong>Academic &amp; Tech Inquiries</strong>
+                <span>Direct message panel for thoughtful conversations.</span>
+              </div>
+            </div>
+
+            <div class="contact-meta-item">
+              <span class="card-icon gold" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </span>
+              <div>
+                <strong>Quick Connect Below</strong>
+                <span>Social platforms stay available in the footer Quick Connect section.</span>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <!-- REPLACE THE href ATTRIBUTES BELOW WITH YOUR ACTUAL PROFILE URLS -->
-        <div class="social-grid">
-          <a href="#" data-unconfigured="true" aria-disabled="true" tabindex="-1" target="_blank" rel="noopener noreferrer" class="social-card-link" aria-label="WhatsApp">
-            <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-              <circle cx="16" cy="16" r="14" fill="#25D366"/>
-              <path d="M16 7.5A8.4 8.4 0 0 0 8.7 20.1L7.6 24.4L12 23.3A8.4 8.4 0 1 0 16 7.5Z" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
-              <path d="M13.2 12.2C13 11.7 12.7 11.7 12.4 11.7H11.8C11.5 11.7 11.1 11.8 10.8 12.2C10.4 12.6 9.5 13.5 9.5 15.2C9.5 16.9 10.8 18.6 11 18.8C11.2 19.1 13.4 22.6 16.9 23.9C19.8 25 20.4 24.8 21 24.7C21.6 24.6 22.9 23.9 23.2 23.1C23.5 22.3 23.5 21.7 23.4 21.5C23.3 21.3 23 21.2 22.6 21C22.2 20.8 20.4 19.9 20.1 19.8C19.8 19.7 19.5 19.6 19.3 20C19.1 20.4 18.4 21.2 18.2 21.4C18 21.7 17.8 21.7 17.4 21.5C17 21.3 15.7 20.9 14.2 19.5C13 18.4 12.2 17.1 12 16.7C11.8 16.3 12 16.1 12.2 15.9C12.4 15.7 12.6 15.4 12.8 15.2C13 15 13.1 14.8 13.2 14.5C13.3 14.2 13.3 14 13.2 13.8C13.1 13.6 12.4 11.8 12.1 11.2" fill="#FFFFFF"/>
-            </svg>
-            <span>WhatsApp</span>
-          </a>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="contact-name">Name <span class="req" aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="contact-name"
+              name="name"
+              class="form-input"
+              placeholder="Your full name"
+              autocomplete="name"
+              required
+              aria-describedby="contact-name-error"
+              aria-invalid="false"
+            />
+            <span class="field-error" id="contact-name-error" role="alert"></span>
+          </div>
 
-          <a href="#" data-unconfigured="true" aria-disabled="true" tabindex="-1" target="_blank" rel="noopener noreferrer" class="social-card-link" aria-label="Telegram">
-            <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-              <circle cx="16" cy="16" r="14" fill="#26A5E4"/>
-              <path d="M22.9 10.3L20.3 22.4C20.1 23.3 19.6 23.5 18.9 23.1L14.9 20.1L13 22C12.8 22.2 12.6 22.4 12.2 22.4L12.5 18.3L19.9 11.6C20.2 11.3 19.8 11.2 19.4 11.5L10.3 17.2L6.3 16C5.5 15.7 5.5 15.1 6.5 14.7L21.9 8.8C22.6 8.5 23.2 9 22.9 10.3Z" fill="#FFFFFF"/>
-            </svg>
-            <span>Telegram</span>
-          </a>
+          <div class="form-row">
+            <label for="contact-email">Email <span class="req" aria-hidden="true">*</span></label>
+            <input
+              type="email"
+              id="contact-email"
+              name="email"
+              class="form-input"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+              aria-describedby="contact-email-error"
+              aria-invalid="false"
+            />
+            <span class="field-error" id="contact-email-error" role="alert"></span>
+          </div>
 
-          <a href="#" data-unconfigured="true" aria-disabled="true" tabindex="-1" target="_blank" rel="noopener noreferrer" class="social-card-link" aria-label="Instagram">
-            <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-              <defs>
-                <radialGradient id="ig-grad-card" cx="30%" cy="107%" r="150%">
-                  <stop offset="0%" stop-color="#FDF497"/>
-                  <stop offset="5%" stop-color="#FDF497"/>
-                  <stop offset="45%" stop-color="#FD5949"/>
-                  <stop offset="60%" stop-color="#D6249F"/>
-                  <stop offset="90%" stop-color="#285AEB"/>
-                </radialGradient>
-              </defs>
-              <rect x="2" y="2" width="28" height="28" rx="8" fill="url(#ig-grad-card)"/>
-              <rect x="7.5" y="7.5" width="17" height="17" rx="5" stroke="#FFFFFF" stroke-width="2"/>
-              <circle cx="16" cy="16" r="4" stroke="#FFFFFF" stroke-width="2"/>
-              <circle cx="21.2" cy="10.8" r="1.2" fill="#FFFFFF"/>
-            </svg>
-            <span>Instagram</span>
-          </a>
+          <div class="form-row">
+            <label for="contact-message">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea
+              id="contact-message"
+              name="message"
+              class="form-textarea"
+              placeholder="Write your message here..."
+              required
+              aria-describedby="contact-message-error"
+              aria-invalid="false"
+            ></textarea>
+            <span class="field-error" id="contact-message-error" role="alert"></span>
+          </div>
 
-          <a href="#" data-unconfigured="true" aria-disabled="true" tabindex="-1" class="social-card-link" aria-label="Gmail">
-            <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-              <rect x="2" y="2" width="28" height="28" rx="8" fill="#FFFFFF"/>
-              <path d="M6.5 23H9.5V14.2L16 19.1L22.5 14.2V23H25.5V10.8C25.5 9.3 23.8 8.5 22.6 9.4L16 14.4L9.4 9.4C8.2 8.5 6.5 9.3 6.5 10.8V23Z" fill="#EA4335"/>
-              <path d="M6.5 10.8V23H9.5V14.2L6.5 11.9V10.8Z" fill="#4285F4"/>
-              <path d="M25.5 10.8V23H22.5V14.2L25.5 11.9V10.8Z" fill="#34A853"/>
-              <path d="M22.5 9.4L16 14.4V19.1L22.5 14.2V9.4Z" fill="#FBBC05"/>
-              <path d="M9.5 9.4L16 14.4V19.1L9.5 14.2V9.4Z" fill="#C5221F"/>
-            </svg>
-            <span>Gmail</span>
-          </a>
+          <div class="form-actions">
+            <button type="submit" class="btn-primary form-submit" id="contact-submit">
+              <span class="btn-spinner" aria-hidden="true"></span>
+              <span class="btn-label">Send Message</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+            <span class="form-note">All fields are required.</span>
+          </div>
 
-          <a href="#" data-unconfigured="true" aria-disabled="true" tabindex="-1" target="_blank" rel="noopener noreferrer" class="social-card-link" aria-label="LinkedIn">
-            <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-              <rect x="2" y="2" width="28" height="28" rx="8" fill="#0A66C2"/>
-              <path d="M11.4 13.5H8.3V23.5H11.4V13.5ZM9.85 8.5C8.85 8.5 8.05 9.3 8.05 10.3C8.05 11.3 8.85 12.1 9.85 12.1C10.85 12.1 11.65 11.3 11.65 10.3C11.65 9.3 10.85 8.5 9.85 8.5ZM23.95 17.8C23.95 14.9 22.4 13.3 19.95 13.3C18.1 13.3 17.25 14.3 16.8 15.05V13.5H13.8V23.5H16.9V18.3C16.9 16.95 17.15 15.65 18.8 15.65C20.45 15.65 20.45 17.2 20.45 18.4V23.5H23.55L23.95 17.8Z" fill="#FFFFFF"/>
-            </svg>
-            <span>LinkedIn</span>
-          </a>
-        </div>
+          <div class="form-status" id="contact-status" role="status" aria-live="polite"></div>
+        </form>
       </div>
     </section>
   </main>
@@ -1986,22 +2247,23 @@
 
         <div class="footer-col">
           <h5>Quick Connect</h5>
+          <!-- REPLACE THE href ATTRIBUTES BELOW WITH YOUR ACTUAL PROFILE URLS -->
           <div class="social-icons-row">
-            <a href="#" data-unconfigured="true" aria-disabled="true" tabindex="-1" target="_blank" rel="noopener noreferrer" class="app-icon-link" aria-label="WhatsApp" title="WhatsApp">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer" class="app-icon-link" aria-label="WhatsApp" title="WhatsApp">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <circle cx="16" cy="16" r="14" fill="#25D366"/>
                 <path d="M16 7.5A8.4 8.4 0 0 0 8.7 20.1L7.6 24.4L12 23.3A8.4 8.4 0 1 0 16 7.5Z" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
                 <path d="M13.2 12.2C13 11.7 12.7 11.7 12.4 11.7H11.8C11.5 11.7 11.1 11.8 10.8 12.2C10.4 12.6 9.5 13.5 9.5 15.2C9.5 16.9 10.8 18.6 11 18.8C11.2 19.1 13.4 22.6 16.9 23.9C19.8 25 20.4 24.8 21 24.7C21.6 24.6 22.9 23.9 23.2 23.1C23.5 22.3 23.5 21.7 23.4 21.5C23.3 21.3 23 21.2 22.6 21C22.2 20.8 20.4 19.9 20.1 19.8C19.8 19.7 19.5 19.6 19.3 20C19.1 20.4 18.4 21.2 18.2 21.4C18 21.7 17.8 21.7 17.4 21.5C17 21.3 15.7 20.9 14.2 19.5C13 18.4 12.2 17.1 12 16.7C11.8 16.3 12 16.1 12.2 15.9C12.4 15.7 12.6 15.4 12.8 15.2C13 15 13.1 14.8 13.2 14.5C13.3 14.2 13.3 14 13.2 13.8C13.1 13.6 12.4 11.8 12.1 11.2" fill="#FFFFFF"/>
               </svg>
             </a>
-            <a href="#" data-unconfigured="true" aria-disabled="true" tabindex="-1" target="_blank" rel="noopener noreferrer" class="app-icon-link" aria-label="Telegram" title="Telegram">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <a href="https://t.me/YOUR_TELEGRAM_USERNAME" target="_blank" rel="noopener noreferrer" class="app-icon-link" aria-label="Telegram" title="Telegram">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <circle cx="16" cy="16" r="14" fill="#26A5E4"/>
                 <path d="M22.9 10.3L20.3 22.4C20.1 23.3 19.6 23.5 18.9 23.1L14.9 20.1L13 22C12.8 22.2 12.6 22.4 12.2 22.4L12.5 18.3L19.9 11.6C20.2 11.3 19.8 11.2 19.4 11.5L10.3 17.2L6.3 16C5.5 15.7 5.5 15.1 6.5 14.7L21.9 8.8C22.6 8.5 23.2 9 22.9 10.3Z" fill="#FFFFFF"/>
               </svg>
             </a>
-            <a href="#" data-unconfigured="true" aria-disabled="true" tabindex="-1" target="_blank" rel="noopener noreferrer" class="app-icon-link" aria-label="Instagram" title="Instagram">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME" target="_blank" rel="noopener noreferrer" class="app-icon-link" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <defs>
                   <radialGradient id="ig-grad" cx="30%" cy="107%" r="150%">
                     <stop offset="0%" stop-color="#FDF497"/>
@@ -2017,8 +2279,8 @@
                 <circle cx="21.2" cy="10.8" r="1.2" fill="#FFFFFF"/>
               </svg>
             </a>
-            <a href="#" data-unconfigured="true" aria-disabled="true" tabindex="-1" class="app-icon-link" aria-label="Gmail" title="Gmail">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <a href="mailto:YOUR_EMAIL@gmail.com" class="app-icon-link" aria-label="Gmail" title="Gmail">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <rect x="2" y="2" width="28" height="28" rx="8" fill="#FFFFFF"/>
                 <path d="M6.5 23H9.5V14.2L16 19.1L22.5 14.2V23H25.5V10.8C25.5 9.3 23.8 8.5 22.6 9.4L16 14.4L9.4 9.4C8.2 8.5 6.5 9.3 6.5 10.8V23Z" fill="#EA4335"/>
                 <path d="M6.5 10.8V23H9.5V14.2L6.5 11.9V10.8Z" fill="#4285F4"/>
@@ -2027,8 +2289,8 @@
                 <path d="M9.5 9.4L16 14.4V19.1L9.5 14.2V9.4Z" fill="#C5221F"/>
               </svg>
             </a>
-            <a href="#" data-unconfigured="true" aria-disabled="true" tabindex="-1" target="_blank" rel="noopener noreferrer" class="app-icon-link" aria-label="LinkedIn" title="LinkedIn">
-              <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" rel="noopener noreferrer" class="app-icon-link" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <rect x="2" y="2" width="28" height="28" rx="8" fill="#0A66C2"/>
                 <path d="M11.4 13.5H8.3V23.5H11.4V13.5ZM9.85 8.5C8.85 8.5 8.05 9.3 8.05 10.3C8.05 11.3 8.85 12.1 9.85 12.1C10.85 12.1 11.65 11.3 11.65 10.3C11.65 9.3 10.85 8.5 9.85 8.5ZM23.95 17.8C23.95 14.9 22.4 13.3 19.95 13.3C18.1 13.3 17.25 14.3 16.8 15.05V13.5H13.8V23.5H16.9V18.3C16.9 16.95 17.15 15.65 18.8 15.65C20.45 15.65 20.45 17.2 20.45 18.4V23.5H23.55L23.95 17.8Z" fill="#FFFFFF"/>
               </svg>
@@ -2149,15 +2411,611 @@
       });
     }
 
+    /* --- Interactive 3D Qualification Globe (Navbar) --- */
+    let globeThemeUpdate = null;
 
-    /* Pointer-following card spotlight; the existing tilt remains deliberately subtle. */
-    if (supportsFinePointer && !prefersReducedMotion) {
-      document.querySelectorAll('.card, .timeline-card, .social-card-link').forEach(card => {
-        card.addEventListener('pointermove', event => {
-          const rect = card.getBoundingClientRect();
-          card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
-          card.style.setProperty('--my', `${event.clientY - rect.top}px`);
-        }, { passive: true });
+    function initQualificationGlobe() {
+      const slot = document.getElementById('hero-globe-col');
+      const stage = document.getElementById('hero-globe-stage');
+      const globeCanvas = document.getElementById('hero-globe-canvas');
+      const nodesLayer = document.getElementById('hero-globe-nodes');
+      const tooltip = document.getElementById('globe-tooltip');
+      const tooltipCat = document.getElementById('globe-tooltip-cat');
+      const tooltipTitle = document.getElementById('globe-tooltip-title');
+
+      if (!slot || !stage || !globeCanvas || !nodesLayer) return;
+
+      const ctx = globeCanvas.getContext('2d');
+      let size = stage.clientWidth || 348;
+      let dpr = Math.min(window.devicePixelRatio || 1, 2);
+      let radius = size * 0.43;
+
+      function resizeGlobeCanvas() {
+        const w = stage.clientWidth;
+        if (!w) return;
+        size = w;
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        globeCanvas.width = Math.round(size * dpr);
+        globeCanvas.height = Math.round(size * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        radius = size * 0.43;
+      }
+      resizeGlobeCanvas();
+
+      const globeItems = [
+        // Special Highlights & Academic Achievements
+        {
+          short: '🥇 Gold',
+          title: 'Gold Medalist — B.Sc. Mathematics',
+          category: 'Special Highlight',
+          type: 'highlight-gold'
+        },
+        {
+          short: 'Topper',
+          title: 'College Topper',
+          category: 'Special Highlight',
+          type: 'highlight-gold'
+        },
+        {
+          short: 'Math Scholar',
+          title: 'Mathematics Scholar',
+          category: 'Special Highlight',
+          type: 'highlight-cyan'
+        },
+        {
+          short: 'AI & Tech',
+          title: 'AI & Technology',
+          category: 'Special Highlight',
+          type: 'highlight-emerald'
+        },
+        {
+          short: 'B.Sc. Maths',
+          title: 'B.Sc. Mathematics',
+          category: 'Academic Achievement',
+          type: 'academic'
+        },
+        {
+          short: 'M.Sc. Maths',
+          title: 'M.Sc. Mathematics — Pursuing',
+          category: 'Academic Achievement',
+          type: 'academic'
+        },
+        {
+          short: 'C.L. Jain',
+          title: 'C.L. Jain College, Firozabad',
+          category: 'Institution',
+          type: 'academic'
+        },
+        // Technical Skills
+        {
+          short: 'Mathematics',
+          title: 'Mathematics',
+          category: 'Core Discipline',
+          type: 'skill'
+        },
+        {
+          short: 'Comp. Basics',
+          title: 'Computer Fundamentals',
+          category: 'Technical Skill',
+          type: 'skill'
+        },
+        {
+          short: 'DTP',
+          title: 'Desktop Publishing (DTP)',
+          category: 'Technical Skill',
+          type: 'skill'
+        },
+        // Tools & Technologies (Official Brand SVGs)
+        {
+          short: 'HTML5',
+          title: 'HTML5',
+          category: 'Tool & Technology',
+          type: 'tool',
+          svg: '<svg viewBox="0 0 32 32" fill="none"><path d="M5 3h22l-2 22.5L16 29l-9-3.5L5 3z" fill="#E34F26"/><path d="M16 5.2v21.5l7.2-2.8L24.8 5.2H16z" fill="#EF652A"/><path d="M16 12.6H9.9l-.3-3.1H16V6.4H6.3l.8 9.2H16v-3zm0 8l-.1.1-3.3-.9-.2-2.3H9.3l.4 4.7 6.3 1.8v-3.4z" fill="#EBEBEB"/><path d="M16 12.6v3h3.6l-.3 3.9-3.3.9v3.4l6.3-1.8.8-9.4H16zm0-6.2v3.1h6.4l.3-3.1H16z" fill="#FFFFFF"/></svg>'
+        },
+        {
+          short: 'CSS3',
+          title: 'CSS3',
+          category: 'Tool & Technology',
+          type: 'tool',
+          svg: '<svg viewBox="0 0 32 32" fill="none"><path d="M5 3h22l-2 22.5L16 29l-9-3.5L5 3z" fill="#1572B6"/><path d="M16 5.2v21.5l7.2-2.8L24.8 5.2H16z" fill="#33A9DC"/><path d="M16 12.6H10l-.3-3H16V6.5H6.5l.2 2.4.7 6.7H16v-3zm0 8l-3.2-.9-.2-2.3H9.5l.4 4.6 6.1 1.7v-3.1z" fill="#EBEBEB"/><path d="M16 12.6v3h3.5l-.3 3.8-3.2.9v3.1l6.1-1.7.8-9.1H16zm0-6.1v3.1h6.3l.3-3.1H16z" fill="#FFFFFF"/></svg>'
+        },
+        {
+          short: 'JavaScript',
+          title: 'JavaScript',
+          category: 'Tool & Technology',
+          type: 'tool',
+          svg: '<svg viewBox="0 0 32 32" fill="none"><rect x="3" y="3" width="26" height="26" rx="3" fill="#F7DF1E"/><path d="M17.3 22.8c.5.9 1.3 1.5 2.6 1.5 1.1 0 1.8-.5 1.8-1.3 0-.9-.7-1.2-1.9-1.7l-.7-.3c-1.9-.8-3.2-1.8-3.2-3.9 0-1.9 1.5-3.4 3.8-3.4 1.6 0 2.8.6 3.7 2l-2 1.3c-.4-.8-.9-1.1-1.7-1.1-.8 0-1.2.5-1.2 1.1 0 .8.5 1.1 1.6 1.6l.7.3c2.3 1 3.6 2 3.6 4.2 0 2.4-1.9 3.7-4.4 3.7-2.4 0-4-1.2-4.8-2.7l2-1.3zm-8 .3c.4.7.8 1.3 1.7 1.3.9 0 1.4-.3 1.4-1.7V14h2.6v8.8c0 2.7-1.6 3.9-3.9 3.9-2.1 0-3.3-1.1-3.9-2.4l2.1-1.2z" fill="#1E293B"/></svg>'
+        },
+        {
+          short: 'Three.js',
+          title: 'Three.js',
+          category: 'Tool & Technology',
+          type: 'tool',
+          svg: '<svg viewBox="0 0 32 32" fill="none"><path d="M6.5 6.5L25.5 12L12.5 25.5L6.5 6.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M16 9.3L12.5 19.3L20.5 14.3L16 9.3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6.5 6.5L16 9.3M25.5 12L20.5 14.3M12.5 25.5L12.5 19.3" stroke="currentColor" stroke-width="1.4"/></svg>'
+        },
+        {
+          short: 'Git',
+          title: 'Git',
+          category: 'Tool & Technology',
+          type: 'tool',
+          svg: '<svg viewBox="0 0 32 32" fill="none"><rect x="6.5" y="6.5" width="19" height="19" rx="3" transform="rotate(45 16 16)" fill="#F05032"/><path d="M13.5 8.5L16 11v8.8m0-6.5l4 4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="11.2" r="1.9" fill="#FFFFFF"/><circle cx="16" cy="20.4" r="1.9" fill="#FFFFFF"/><circle cx="20.1" cy="17.2" r="1.9" fill="#FFFFFF"/></svg>'
+        },
+        {
+          short: 'GitHub',
+          title: 'GitHub',
+          category: 'Tool & Technology',
+          type: 'tool',
+          svg: '<svg viewBox="0 0 32 32" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M16 3C8.82 3 3 8.82 3 16c0 5.75 3.73 10.62 8.9 12.34.65.12.89-.28.89-.63v-2.2c-3.62.79-4.38-1.74-4.38-1.74-.59-1.5-1.45-1.9-1.45-1.9-1.18-.81.09-.79.09-.79 1.31.09 2 1.35 2 1.35 1.16 1.99 3.05 1.41 3.8 1.08.12-.84.45-1.41.82-1.74-2.89-.33-5.93-1.45-5.93-6.43 0-1.42.51-2.58 1.34-3.49-.13-.33-.58-1.66.13-3.45 0 0 1.09-.35 3.58 1.33a12.4 12.4 0 0 1 6.52 0c2.48-1.68 3.57-1.33 3.57-1.33.71 1.79.26 3.12.13 3.45.84.91 1.34 2.07 1.34 3.49 0 4.99-3.04 6.1-5.94 6.42.47.4.88 1.19.88 2.41v3.57c0 .35.24.76.9.63C25.27 26.62 29 21.75 29 16c0-7.18-5.82-13-13-13Z" fill="currentColor"/></svg>'
+        },
+        {
+          short: 'VS Code',
+          title: 'Visual Studio Code',
+          category: 'Tool & Technology',
+          type: 'tool',
+          svg: '<svg viewBox="0 0 32 32" fill="none"><path d="M23.5 3.5L11.8 14.3 6.2 10 4 11.4v9.2L6.2 22l5.6-4.3 11.7 10.8L28 26.3V5.7l-4.5-2.2zM23.5 22.6L15.4 16l8.1-6.6v13.2z" fill="#007ACC"/></svg>'
+        },
+        {
+          short: 'AI Tools',
+          title: 'AI Tools & Platforms',
+          category: 'Tool & Technology',
+          type: 'tool',
+          svg: '<svg viewBox="0 0 32 32" fill="none"><defs><linearGradient id="globe-ai-grad" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#38BDF8"/><stop offset="55%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#F5B942"/></linearGradient></defs><path d="M16 4C16.7 11.2 20.8 15.3 28 16C20.8 16.7 16.7 20.8 16 28C15.3 20.8 11.2 16.7 4 16C11.2 15.3 15.3 11.2 16 4Z" fill="url(#globe-ai-grad)"/></svg>'
+        }
+      ];
+
+      // Distribute nodes cleanly across [-0.78, +0.78] latitude so no item ever gets stuck on the poles,
+      // and place special highlights near the front equatorial band where they are most visible.
+      const goldenAngle = Math.PI * (3 - Math.sqrt(5));
+      const slotOrder = [8, 9, 7, 10, 5, 12, 4, 13, 6, 11, 2, 15, 3, 14, 1, 16, 0, 17];
+      const nodes = globeItems.map((item, idx) => {
+        const sIdx = slotOrder[idx] !== undefined ? slotOrder[idx] : idx;
+        const y = -0.78 + (sIdx / (globeItems.length - 1)) * 1.56;
+        const ringRadius = Math.sqrt(Math.max(0, 1 - y * y));
+        const theta = goldenAngle * sIdx;
+        const x = Math.cos(theta) * ringRadius;
+        const z = Math.sin(theta) * ringRadius;
+
+        const el = document.createElement('button');
+        el.type = 'button';
+        el.className = `globe-node type-${item.type}`;
+        el.setAttribute('aria-label', `${item.title} (${item.category})`);
+        if (item.type === 'tool' && item.svg) {
+          el.innerHTML = item.svg;
+        } else {
+          el.textContent = item.short;
+        }
+
+        nodesLayer.appendChild(el);
+        return { item, el, x, y, z };
+      });
+
+      // Tooltip handling
+      let hoveredNode = null;
+      let activeTapTimer = null;
+
+      function showTooltip(node) {
+        if (!node) {
+          tooltip.classList.remove('visible');
+          nodes.forEach(n => n.el.classList.remove('is-focused'));
+          return;
+        }
+        hoveredNode = node;
+        nodes.forEach(n => n.el.classList.toggle('is-focused', n === node));
+        tooltipCat.textContent = node.item.category;
+        tooltipTitle.textContent = node.item.title;
+        tooltip.classList.add('visible');
+      }
+
+      function hideTooltip() {
+        hoveredNode = null;
+        tooltip.classList.remove('visible');
+        nodes.forEach(n => n.el.classList.remove('is-focused'));
+      }
+
+      nodes.forEach(node => {
+        node.el.addEventListener('pointerenter', () => {
+          if (!isDragging) showTooltip(node);
+        });
+        node.el.addEventListener('pointerleave', () => {
+          if (hoveredNode === node) hideTooltip();
+        });
+        node.el.addEventListener('focus', () => showTooltip(node));
+        node.el.addEventListener('blur', () => hideTooltip());
+        node.el.addEventListener('click', (e) => {
+          e.stopPropagation();
+          showTooltip(node);
+          clearTimeout(activeTapTimer);
+          activeTapTimer = setTimeout(hideTooltip, 2600);
+        });
+      });
+
+      // 3D Rotation State (with smooth drag + inertia)
+      let rotX = -0.22;
+      let rotY = 0.4;
+      let velX = 0;
+      let velY = 0;
+      let isDragging = false;
+      let lastPointerX = 0;
+      let lastPointerY = 0;
+      let pointerId = null;
+
+      // Precompute wireframe meridians & parallels (unit sphere)
+      const parallels = [-0.65, -0.35, 0, 0.35, 0.65];
+      const meridians = [0, Math.PI / 4, Math.PI / 2, (3 * Math.PI) / 4];
+      const segs = 56;
+
+      function rotatePoint(px, py, pz, rx, ry) {
+        // Rotate around Y
+        const cosY = Math.cos(ry);
+        const sinY = Math.sin(ry);
+        const x1 = px * cosY + pz * sinY;
+        const z1 = -px * sinY + pz * cosY;
+        // Rotate around X
+        const cosX = Math.cos(rx);
+        const sinX = Math.sin(rx);
+        const y2 = py * cosX - z1 * sinX;
+        const z2 = py * sinX + z1 * cosX;
+        return { x: x1, y: y2, z: z2 };
+      }
+
+      let isDark = htmlEl.getAttribute('data-theme') === 'dark';
+
+      function drawGlobeFrame() {
+        if (slot.offsetParent === null) return;
+        const cx = size / 2;
+        const cy = size / 2;
+
+        ctx.clearRect(0, 0, size, size);
+
+        // Transparent glass-like sphere fill with subtle radial reflection
+        const glassGrad = ctx.createRadialGradient(
+          cx - radius * 0.32, cy - radius * 0.35, radius * 0.08,
+          cx, cy, radius
+        );
+        if (isDark) {
+          glassGrad.addColorStop(0, 'rgba(226, 232, 240, 0.12)');
+          glassGrad.addColorStop(0.55, 'rgba(56, 189, 248, 0.05)');
+          glassGrad.addColorStop(1, 'rgba(15, 23, 42, 0.24)');
+        } else {
+          glassGrad.addColorStop(0, 'rgba(255, 255, 255, 0.56)');
+          glassGrad.addColorStop(0.55, 'rgba(3, 105, 161, 0.06)');
+          glassGrad.addColorStop(1, 'rgba(15, 23, 42, 0.09)');
+        }
+
+        ctx.beginPath();
+        ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+        ctx.fillStyle = glassGrad;
+        ctx.fill();
+
+        const frontLine = isDark ? 'rgba(56, 189, 248, 0.36)' : 'rgba(3, 105, 161, 0.30)';
+        const backLine = isDark ? 'rgba(148, 163, 184, 0.12)' : 'rgba(15, 23, 42, 0.10)';
+        const eqHighlight = isDark ? 'rgba(251, 191, 36, 0.34)' : 'rgba(180, 83, 9, 0.28)';
+
+        function drawCurve(sampleFn, isEquator) {
+          for (let i = 0; i < segs; i++) {
+            const t0 = (i / segs) * Math.PI * 2;
+            const t1 = ((i + 1) / segs) * Math.PI * 2;
+            const a = sampleFn(t0);
+            const b = sampleFn(t1);
+            const ra = rotatePoint(a.x, a.y, a.z, rotX, rotY);
+            const rb = rotatePoint(b.x, b.y, b.z, rotX, rotY);
+            const avgZ = (ra.z + rb.z) * 0.5;
+
+            ctx.beginPath();
+            ctx.moveTo(cx + ra.x * radius, cy + ra.y * radius);
+            ctx.lineTo(cx + rb.x * radius, cy + rb.y * radius);
+            ctx.lineWidth = isEquator ? 1.45 : 0.95;
+            if (isEquator && avgZ > 0) {
+              ctx.strokeStyle = eqHighlight;
+            } else {
+              ctx.strokeStyle = avgZ >= 0 ? frontLine : backLine;
+            }
+            ctx.stroke();
+          }
+        }
+
+        // Latitude rings (parallels)
+        for (let p = 0; p < parallels.length; p++) {
+          const latY = parallels[p];
+          const latR = Math.sqrt(Math.max(0, 1 - latY * latY));
+          drawCurve((t) => ({ x: Math.cos(t) * latR, y: latY, z: Math.sin(t) * latR }), latY === 0);
+        }
+
+        // Longitude rings (meridians)
+        for (let m = 0; m < meridians.length; m++) {
+          const phi = meridians[m];
+          const cosP = Math.cos(phi);
+          const sinP = Math.sin(phi);
+          drawCurve((t) => ({ x: Math.cos(t) * cosP, y: Math.sin(t), z: Math.cos(t) * sinP }), false);
+        }
+
+        // Outer subtle glowing edge rim
+        ctx.beginPath();
+        ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+        ctx.lineWidth = 1.6;
+        ctx.strokeStyle = isDark ? 'rgba(56, 189, 248, 0.52)' : 'rgba(3, 105, 161, 0.42)';
+        ctx.stroke();
+
+        // Update projected DOM nodes with spherical depth scaling & opacity
+        const spread = radius * 0.94;
+        for (let i = 0; i < nodes.length; i++) {
+          const n = nodes[i];
+          const rp = rotatePoint(n.x, n.y, n.z, rotX, rotY);
+          const depthNorm = (rp.z + 1) * 0.5; // 0 = rear, 1 = front
+          const scale = 0.58 + depthNorm * 0.48;
+          const opacity = n === hoveredNode ? 1 : (0.20 + Math.pow(depthNorm, 1.35) * 0.80);
+          const zIndex = Math.round(depthNorm * 100);
+
+          n.el.style.transform = `translate(-50%, -50%) translate3d(${(rp.x * spread).toFixed(1)}px, ${(rp.y * spread).toFixed(1)}px, 0) scale(${scale.toFixed(2)})`;
+          n.el.style.opacity = opacity.toFixed(2);
+          n.el.style.zIndex = String(zIndex);
+        }
+      }
+
+      // Pointer / Touch Drag Events (smooth, non-interfering with navbar links)
+      stage.addEventListener('pointerdown', (e) => {
+        if (e.button !== 0 && e.pointerType === 'mouse') return;
+        isDragging = true;
+        pointerId = e.pointerId;
+        lastPointerX = e.clientX;
+        lastPointerY = e.clientY;
+        velX = 0;
+        velY = 0;
+        stage.setPointerCapture(pointerId);
+        hideTooltip();
+      });
+
+      stage.addEventListener('pointermove', (e) => {
+        if (!isDragging || e.pointerId !== pointerId) return;
+        const dx = e.clientX - lastPointerX;
+        const dy = e.clientY - lastPointerY;
+        lastPointerX = e.clientX;
+        lastPointerY = e.clientY;
+
+        rotY += dx * 0.012;
+        rotX += dy * 0.012;
+        rotX = Math.max(-1.2, Math.min(1.2, rotX));
+
+        velY = dx * 0.008;
+        velX = dy * 0.008;
+
+        if (prefersReducedMotion) drawGlobeFrame();
+      });
+
+      function endDrag(e) {
+        if (!isDragging || (e.pointerId !== undefined && e.pointerId !== pointerId)) return;
+        isDragging = false;
+        try {
+          if (pointerId !== null) stage.releasePointerCapture(pointerId);
+        } catch (err) {}
+        pointerId = null;
+      }
+
+      stage.addEventListener('pointerup', endDrag);
+      stage.addEventListener('pointercancel', endDrag);
+
+      globeThemeUpdate = (dark) => {
+        isDark = dark;
+        drawGlobeFrame();
+      };
+
+      let resizeTimerGlobe;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimerGlobe);
+        resizeTimerGlobe = setTimeout(() => {
+          resizeGlobeCanvas();
+          drawGlobeFrame();
+        }, 120);
+      });
+
+      drawGlobeFrame();
+
+      if (prefersReducedMotion) return;
+
+      let lastT = performance.now();
+      let idleTiltT = 0;
+      function animateGlobe(now) {
+        requestAnimationFrame(animateGlobe);
+        if (document.hidden || slot.offsetParent === null) {
+          lastT = now;
+          return;
+        }
+        const dt = Math.min((now - lastT) * 0.001, 0.05);
+        lastT = now;
+
+        if (!isDragging) {
+          // Gentle inertia decay
+          velX *= 0.94;
+          velY *= 0.94;
+
+          rotX += velX;
+          rotY += velY;
+
+          // Smooth multi-axis ambient auto-rotation when idle so every band sweeps into view
+          if (!hoveredNode && Math.abs(velY) < 0.002 && Math.abs(velX) < 0.002) {
+            idleTiltT += dt;
+            rotY += dt * 0.26;
+            const targetTiltX = Math.sin(idleTiltT * 0.42) * 0.34;
+            rotX += (targetTiltX - rotX) * dt * 0.9;
+          }
+
+          rotX = Math.max(-1.2, Math.min(1.2, rotX));
+        }
+
+        drawGlobeFrame();
+      }
+      requestAnimationFrame(animateGlobe);
+    }
+
+    initQualificationGlobe();
+
+    /* --- Contact Form Validation & Honest Delivery Handling --- */
+    // To enable real email delivery, set your backend or form service endpoint below
+    // (e.g., Formspree, Web3Forms, or your own serverless endpoint).
+    const CONTACT_CONFIG = {
+      endpoint: '',
+      method: 'POST'
+    };
+
+    const contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+      const nameInput = document.getElementById('contact-name');
+      const emailInput = document.getElementById('contact-email');
+      const messageInput = document.getElementById('contact-message');
+      const nameErr = document.getElementById('contact-name-error');
+      const emailErr = document.getElementById('contact-email-error');
+      const messageErr = document.getElementById('contact-message-error');
+      const submitBtn = document.getElementById('contact-submit');
+      const btnLabel = submitBtn.querySelector('.btn-label');
+      const statusBox = document.getElementById('contact-status');
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+      let isSubmitting = false;
+
+      function setFieldError(input, errEl, message) {
+        const hasError = Boolean(message);
+        input.setAttribute('aria-invalid', String(hasError));
+        errEl.textContent = message || '';
+        errEl.classList.toggle('visible', hasError);
+      }
+
+      function validateName() {
+        const v = nameInput.value.trim();
+        if (!v) {
+          setFieldError(nameInput, nameErr, 'Please enter your name.');
+          return false;
+        }
+        if (v.length < 2) {
+          setFieldError(nameInput, nameErr, 'Name must be at least 2 characters.');
+          return false;
+        }
+        setFieldError(nameInput, nameErr, '');
+        return true;
+      }
+
+      function validateEmail() {
+        const v = emailInput.value.trim();
+        if (!v) {
+          setFieldError(emailInput, emailErr, 'Please enter your email address.');
+          return false;
+        }
+        if (!emailRegex.test(v)) {
+          setFieldError(emailInput, emailErr, 'Please enter a valid email address.');
+          return false;
+        }
+        setFieldError(emailInput, emailErr, '');
+        return true;
+      }
+
+      function validateMessage() {
+        const v = messageInput.value.trim();
+        if (!v) {
+          setFieldError(messageInput, messageErr, 'Please write your message.');
+          return false;
+        }
+        if (v.length < 10) {
+          setFieldError(messageInput, messageErr, 'Please write at least 10 characters.');
+          return false;
+        }
+        setFieldError(messageInput, messageErr, '');
+        return true;
+      }
+
+      function showFormStatus(type, title, body) {
+        statusBox.className = `form-status visible ${type}`;
+        statusBox.innerHTML = '';
+        const strong = document.createElement('strong');
+        strong.textContent = title;
+        const text = document.createTextNode(body);
+        statusBox.appendChild(strong);
+        statusBox.appendChild(text);
+      }
+
+      nameInput.addEventListener('blur', validateName);
+      emailInput.addEventListener('blur', validateEmail);
+      messageInput.addEventListener('blur', validateMessage);
+
+      nameInput.addEventListener('input', () => {
+        if (nameInput.getAttribute('aria-invalid') === 'true') validateName();
+      });
+      emailInput.addEventListener('input', () => {
+        if (emailInput.getAttribute('aria-invalid') === 'true') validateEmail();
+      });
+      messageInput.addEventListener('input', () => {
+        if (messageInput.getAttribute('aria-invalid') === 'true') validateMessage();
+      });
+
+      contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (isSubmitting) return;
+
+        statusBox.className = 'form-status';
+
+        const okName = validateName();
+        const okEmail = validateEmail();
+        const okMessage = validateMessage();
+
+        if (!okName || !okEmail || !okMessage) {
+          const firstInvalid = !okName ? nameInput : (!okEmail ? emailInput : messageInput);
+          firstInvalid.focus();
+          return;
+        }
+
+        isSubmitting = true;
+        submitBtn.disabled = true;
+        submitBtn.classList.add('loading');
+        btnLabel.textContent = 'Checking...';
+
+        const payload = {
+          name: nameInput.value.trim(),
+          email: emailInput.value.trim(),
+          message: messageInput.value.trim()
+        };
+
+        try {
+          if (!CONTACT_CONFIG.endpoint) {
+            await new Promise(resolve => setTimeout(resolve, 420));
+            showFormStatus(
+              'info',
+              'Form validated — delivery endpoint not configured',
+              'No email service or backend endpoint is connected yet, so your message has not been sent. To enable real delivery, add a valid endpoint URL in CONTACT_CONFIG inside the script. Meanwhile, please use the Quick Connect links in the footer.'
+            );
+            return;
+          }
+
+          btnLabel.textContent = 'Sending...';
+          const res = await fetch(CONTACT_CONFIG.endpoint, {
+            method: CONTACT_CONFIG.method || 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify(payload)
+          });
+
+          if (!res.ok) {
+            throw new Error(`Request failed with status ${res.status}`);
+          }
+
+          contactForm.reset();
+          showFormStatus(
+            'success',
+            'Message sent',
+            'Thank you for reaching out. Your message has been delivered successfully.'
+          );
+        } catch (err) {
+          showFormStatus(
+            'error',
+            'Unable to send message',
+            'There was a problem delivering your message. Please try again later or use the Quick Connect links in the footer.'
+          );
+        } finally {
+          isSubmitting = false;
+          submitBtn.disabled = false;
+          submitBtn.classList.remove('loading');
+          btnLabel.textContent = 'Send Message';
+        }
       });
     }
 
@@ -2255,7 +3113,7 @@
       const particles = new THREE.Points(particleGeo, particleMat);
       scene.add(particles);
 
-      // Floating Equations
+      // Floating Equations (appearance strictly preserved; only motion refined to smooth drift)
       const eqGroup = new THREE.Group();
       scene.add(eqGroup);
 
@@ -2285,6 +3143,7 @@
         mesh.rotation.set(rotX, rotY, 0);
         eqGroup.add(mesh);
 
+        // Smooth, wide, calm 3D drifting parameters
         planes.push({
           mesh,
           eq,
@@ -2294,8 +3153,15 @@
           baseRotX: rotX,
           baseRotY: rotY,
           depthFactor,
-          phase: i * 0.92,
-          speed: 0.30 + (i % 3) * 0.09
+          phaseX: i * 1.37 + 0.4,
+          phaseY: i * 0.91 + 1.2,
+          phaseZ: i * 1.15 + 2.1,
+          speedX: 0.075 + (i % 3) * 0.018,
+          speedY: 0.062 + ((i + 1) % 3) * 0.016,
+          speedZ: 0.052 + ((i + 2) % 3) * 0.014,
+          driftX: 1.55 + (i % 2) * 0.45,
+          driftY: 1.15 + ((i + 1) % 2) * 0.38,
+          driftZ: 0.62 + (i % 3) * 0.12
         });
       });
 
@@ -2354,12 +3220,20 @@
         particles.rotation.y = elapsed * 0.015 + mouseX * 0.025;
         particles.rotation.x = mouseY * 0.02;
 
+        // Smooth organic 3D drifting across each formula's designated area
         for (let i = 0; i < planes.length; i++) {
           const p = planes[i];
-          p.mesh.position.y = p.baseY + Math.sin(elapsed * p.speed + p.phase) * 0.28;
-          p.mesh.position.x = p.baseX + Math.cos(elapsed * p.speed * 0.72 + p.phase) * 0.22;
-          p.mesh.rotation.z = Math.sin(elapsed * 0.26 + p.phase) * 0.03;
-          p.mesh.rotation.y = p.baseRotY + Math.cos(elapsed * 0.22 + p.phase) * 0.04;
+          const tx = elapsed * p.speedX + p.phaseX;
+          const ty = elapsed * p.speedY + p.phaseY;
+          const tz = elapsed * p.speedZ + p.phaseZ;
+
+          p.mesh.position.x = p.baseX + (Math.sin(tx) * 0.78 + Math.sin(tx * 0.43 + 1.1) * 0.22) * p.driftX;
+          p.mesh.position.y = p.baseY + (Math.cos(ty) * 0.76 + Math.sin(ty * 0.37 + 0.6) * 0.24) * p.driftY;
+          p.mesh.position.z = p.baseZ + Math.sin(tz) * p.driftZ;
+
+          p.mesh.rotation.z = Math.sin(tx * 0.55) * 0.045;
+          p.mesh.rotation.y = p.baseRotY + Math.cos(ty * 0.5) * 0.07;
+          p.mesh.rotation.x = p.baseRotX + Math.sin(tz * 0.6) * 0.035;
         }
 
         renderer.render(scene, camera);
@@ -2376,7 +3250,7 @@
     function applyTheme(theme) {
       htmlEl.setAttribute('data-theme', theme);
       try {
-        localStorage.setItem('sr-theme', theme);
+        localStorage.setItem('sr-theme-v2', theme);
       } catch (e) {}
 
       const isDark = theme === 'dark';
@@ -2393,28 +3267,15 @@
         });
         if (prefersReducedMotion && renderOnce) renderOnce();
       }
-    }
-
-
-    /* Honest contact placeholders: activate them only after real URLs are supplied. */
-    document.querySelectorAll('a[data-unconfigured="true"]').forEach(link => {
-      link.addEventListener('click', event => event.preventDefault());
-    });
-
-    /* Keep the theme control's accessible state synchronized. */
-    function syncThemeControl() {
-      const dark = htmlEl.getAttribute('data-theme') !== 'light';
-      toggleBtn.setAttribute('aria-pressed', String(!dark));
-      toggleBtn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
-      toggleBtn.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
+      if (globeThemeUpdate) {
+        globeThemeUpdate(isDark);
+      }
     }
 
     toggleBtn.addEventListener('click', () => {
       const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       applyTheme(next);
-      syncThemeControl();
     });
-    syncThemeControl();
   </script>
 </body>
 </html>
