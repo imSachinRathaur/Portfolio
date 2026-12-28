@@ -1,15 +1,20 @@
+
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 245">
+
   <style>
     .sr-shape-light {
       display: inline;
     }
+
     .sr-shape-dark {
       display: none;
     }
+
     @media (prefers-color-scheme: dark) {
       .sr-shape-light {
         display: none;
       }
+
       .sr-shape-dark {
         display: inline;
       }
@@ -17,34 +22,81 @@
   </style>
 
   <defs>
+
     <!-- Light Mode Gradient -->
-    <linearGradient id="grad-light" gradientUnits="userSpaceOnUse" x1="55" y1="65" x2="170" y2="195">
-      <stop offset="0%" stop-color="#0f172a" />
-      <stop offset="44%" stop-color="#0f172a" />
-      <stop offset="70%" stop-color="#b45309" />
-      <stop offset="100%" stop-color="#0369a1" />
+    <linearGradient id="grad-light"
+      gradientUnits="userSpaceOnUse"
+      x1="55" y1="65" x2="170" y2="195">
+
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="44%" stop-color="#0f172a"/>
+      <stop offset="70%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+
     </linearGradient>
 
     <!-- Dark Mode Gradient -->
-    <linearGradient id="grad-dark" gradientUnits="userSpaceOnUse" x1="55" y1="65" x2="170" y2="195">
-      <stop offset="0%" stop-color="#f8fafc" />
-      <stop offset="44%" stop-color="#f8fafc" />
-      <stop offset="70%" stop-color="#f5b942" />
-      <stop offset="100%" stop-color="#38bdf8" />
+    <linearGradient id="grad-dark"
+      gradientUnits="userSpaceOnUse"
+      x1="55" y1="65" x2="170" y2="195">
+
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="44%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+
     </linearGradient>
+
   </defs>
 
   <!-- Light Mode Monogram -->
   <g class="sr-shape-light">
-    <path d="M 145 45 L 75 45 A 30 30 0 0 0 65 103 L 118 122" fill="none" stroke="url(#grad-light)" stroke-width="28" stroke-linecap="butt" stroke-linejoin="round" />
-    <path d="M 48 152 L 118 152 A 26 26 0 0 0 144 126 A 18 18 0 0 1 162 108 L 172 108" fill="none" stroke="url(#grad-light)" stroke-width="28" stroke-linecap="butt" stroke-linejoin="round" />
-    <polygon points="126,178 154,167 154,218 126,218" fill="url(#grad-light)" />
+
+    <path
+      d="M 145 45 L 75 45 A 30 30 0 0 0 65 103 L 118 122"
+      fill="none"
+      stroke="url(#grad-light)"
+      stroke-width="28"
+      stroke-linecap="butt"
+      stroke-linejoin="round"/>
+
+    <path
+      d="M 48 152 L 118 152 A 26 26 0 0 0 144 126 A 18 18 0 0 1 162 108 L 172 108"
+      fill="none"
+      stroke="url(#grad-light)"
+      stroke-width="28"
+      stroke-linecap="butt"
+      stroke-linejoin="round"/>
+
+    <polygon
+      points="126,178 154,167 154,218 126,218"
+      fill="url(#grad-light)"/>
+
   </g>
 
   <!-- Dark Mode Monogram -->
   <g class="sr-shape-dark">
-    <path d="M 145 45 L 75 45 A 30 30 0 0 0 65 103 L 118 122" fill="none" stroke="url(#grad-dark)" stroke-width="28" stroke-linecap="butt" stroke-linejoin="round" />
-    <path d="M 48 152 L 118 152 A 26 26 0 0 0 144 126 A 18 18 0 0 1 162 108 L 172 108" fill="none" stroke="url(#grad-dark)" stroke-width="28" stroke-linecap="butt" stroke-linejoin="round" />
-    <polygon points="126,178 154,167 154,218 126,218" fill="url(#grad-dark)" />
+
+    <path
+      d="M 145 45 L 75 45 A 30 30 0 0 0 65 103 L 118 122"
+      fill="none"
+      stroke="url(#grad-dark)"
+      stroke-width="28"
+      stroke-linecap="butt"
+      stroke-linejoin="round"/>
+
+    <path
+      d="M 48 152 L 118 152 A 26 26 0 0 0 144 126 A 18 18 0 0 1 162 108 L 172 108"
+      fill="none"
+      stroke="url(#grad-dark)"
+      stroke-width="28"
+      stroke-linecap="butt"
+      stroke-linejoin="round"/>
+
+    <polygon
+      points="126,178 154,167 154,218 126,218"
+      fill="url(#grad-dark)"/>
+
   </g>
+
 </svg>
